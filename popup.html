@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>AI Email Replier</title>
+</head>
+<body>
+  <div class="container">
+    <!-- Setup screen -->
+    <div id="setup-screen">
+      <h2>Welcome</h2>
+      <p>Enter your Gemini API key to continue.</p>
+      <input type="password" id="api-key-input" placeholder="Paste your Gemini API key">
+      <button id="save-key-btn">Save and Start</button>
+      <a href="https://aistudio.google.com/app/apikey" target="_blank" class="help-link">Where do I get a key?</a>
+    </div>
+
+    <!-- Main screen -->
+    <div id="main-screen" style="display: none;">
+      <div class="header">
+        <h2>Generate Reply</h2>
+        <button id="reset-settings" title="Reset Settings">⚙️</button>
+      </div>
+      
+      <div class="form-group">
+        <label for="tone-select">Tone:</label>
+        <select id="tone-select">
+          <option value="formal">Formal</option>
+          <option value="friendly">Friendly</option>
+          <option value="thankful">Thank You</option>
+          <option value="declining">Decline</option>
+        </select>
+      </div>
+
+      <button id="generate-btn">Generate Reply</button>
+      
+      <div class="result-area">
+        <label for="result-text">Generated Reply:</label>
+        <textarea id="result-text" readonly placeholder="The reply will appear here..."></textarea>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
