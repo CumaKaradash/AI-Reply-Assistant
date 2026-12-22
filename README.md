@@ -2,6 +2,8 @@
 
 An AI assistant that uses the power of Google's **Gemini API** to read your emails in Gmail and draft a reply in the tone you choose (formal, friendly, etc.) within seconds.
 
+<img src="docs/screenshot.png" alt="AI Email Replier popup asking for a Gemini API key" width="390">
+
 ## Features
 
 - **Gmail Integration:** Automatically detects the content of the open email.
@@ -29,3 +31,7 @@ To use this extension you need a free API key from Google AI Studio:
 
 ## Privacy Note
 This extension sends your email content to the Google Gemini API **only** at that moment and **only** to generate a reply. Your data is not stored on any other server.
+
+## License
+
+[MIT](LICENSE)
